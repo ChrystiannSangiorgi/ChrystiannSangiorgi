@@ -5,16 +5,24 @@ Estudante de Ciência da Computação em transição para tech, com +15 anos de 
 🎯 **Foco profissional:** Desenvolvimento Back-end · Python / FastAPI · API REST
 🔭 **Próximos passos:** Cloud (AWS) · Engenharia de Dados
 🎓 **Formação:** Ciência da Computação · UNICID · 3º semestre
+🧑‍🏫 **Monitoria:** Projeto de Software · UNICID · 2026/2
 
 ---
 
-## 🚀 Construindo agora
+## 🚀 Projetos em destaque
 
-**[Impulso Pro](https://github.com/ChrystiannSangiorgi/impulso-pro)** — SaaS full-stack de gestão de treinamentos operacionais para redes de restaurantes.
+**[BusquePromo](https://github.com/ChrystiannSangiorgi/busquepromo)** · [ver no ar](https://busquepromo-395375419498.southamerica-east1.run.app/)
+Plataforma que centraliza e verifica ofertas de supermercado: lê os encartes que as redes enviam por WhatsApp com IA multimodal, passa cada item por curadoria e oferece busca, comparação entre mercados, histórico de preço e simulação da lista de compras.
+Back-end: Python · FastAPI · PostgreSQL · SQLAlchemy · Alembic · Docker · Cloud Run.
+Product Owner do Squad 01 na disciplina Projeto de Software (UNICID, 2026/2).
+
+**[Impulso Pro](https://github.com/ChrystiannSangiorgi/impulso-pro)** · SaaS full-stack de gestão de treinamentos operacionais para redes de restaurantes.
 Back-end: Python · FastAPI · SQLAlchemy · MySQL · JWT + bcrypt.
-Desenvolvido solo com Scrum adaptado via GitHub Projects, banco normalizado em 3NF, documentação completa com Product Backlog, DoD e Sprint Reviews na Wiki.
+Desenvolvido solo com Scrum adaptado via GitHub Projects, banco normalizado em 3NF e documentação com Product Backlog, DoD e Sprint Reviews na Wiki. Pausado após a Sprint 02.
 
-**[VitaUBS](https://github.com/ChrystiannSangiorgi/VitaUBS)** — Case de UX/UI. App mobile para consulta de medicamentos nas UBS. PM e Scrum Master de uma equipe de 5 pessoas.
+**[Dashboard de salários na área de dados](https://github.com/ChrystiannSangiorgi/analise-dados-Python)** · Análise interativa de 133 mil registros com Python e Streamlit.
+
+**[VitaUBS](https://github.com/ChrystiannSangiorgi/VitaUBS)** · Case de UX/UI. App mobile para consulta de medicamentos nas UBS. PM e Scrum Master de uma equipe de 5 pessoas.
 
 📚 [Portfólio acadêmico completo →](https://github.com/ChrystiannSangiorgi/portfolio-chrystiann-caesar-sangiorgi-de-oliveira)
 
@@ -32,6 +40,7 @@ Desenvolvido solo com Scrum adaptado via GitHub Projects, banco normalizado em 3
 **Banco de dados**
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 **Front-end**
 
